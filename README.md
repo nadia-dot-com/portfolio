@@ -53,4 +53,4 @@ You need [Node.js](https://nodejs.org) and [Yarn](https://yarnpkg.com).
 
 ## Contact
 
-Write to me through the contact section on the [live site](https://nadiia-lezhanska.vercel.app).
+Write to me through the contact section on the [Live site](https://nadiia-lezhanska.vercel.app).
