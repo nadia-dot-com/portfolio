@@ -5,7 +5,10 @@ import {
   MessageCircle,
   Mic,
   Package,
+  RefreshCw,
+  Search,
   ShoppingCart,
+  UserCog,
   Workflow,
 } from "lucide-react";
 import type { ProjectData } from "./ProjectCard/ProjectCard";
@@ -78,5 +81,32 @@ export const projects: ProjectData[] = [
     liveUrl: "https://house-staff.onrender.com",
     githubUrl: "https://github.com/nadia-dot-com/house-staff",
     storybookUrl: "https://nadia-dot-com.github.io/house-staff",
+  },
+  {
+    id: "tikTalk",
+    video: "/tik-talk/tik-talk-angular.mp4",
+    poster: "/tik-talk/tik-talk-hero.webp",
+    screens: [
+      { key: "login", src: "/tik-talk/login.webp" },
+      { key: "profile", src: "/tik-talk/user-page.webp" },
+      { key: "search", src: "/tik-talk/search.webp" },
+      { key: "settings", src: "/tik-talk/settings.webp" },
+    ],
+    items: [
+      { key: "auth", icon: LogIn },
+      { key: "tokens", icon: RefreshCw },
+      { key: "search", icon: Search },
+      { key: "settings", icon: UserCog },
+    ],
+    tags: [
+      "Angular",
+      "TypeScript",
+      "RxJS",
+      "Signals",
+      "Reactive Forms",
+      "SCSS",
+      "Vitest",
+    ],
+    githubUrl: "https://github.com/nadia-dot-com/tik-talk-angular-frontend",
   },
 ];

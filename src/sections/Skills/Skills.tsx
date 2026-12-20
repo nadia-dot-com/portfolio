@@ -1,5 +1,8 @@
 import { Flex, Icon, List, Text } from "@chakra-ui/react";
+import chakra from "@iconify-icons/devicon/chakraui";
+import zustand from "@iconify-icons/devicon/zustand";
 import angular from "@iconify-icons/logos/angular-icon";
+import biome from "@iconify-icons/logos/biomejs-icon";
 import bitbucket from "@iconify-icons/logos/bitbucket";
 import css from "@iconify-icons/logos/css-3";
 import cypress from "@iconify-icons/logos/cypress-icon";
@@ -9,6 +12,7 @@ import git from "@iconify-icons/logos/git-icon";
 import github from "@iconify-icons/logos/github-icon";
 import html from "@iconify-icons/logos/html-5";
 import javascript from "@iconify-icons/logos/javascript";
+import jira from "@iconify-icons/logos/jira";
 import jotai from "@iconify-icons/logos/jotai";
 import nextjs from "@iconify-icons/logos/nextjs-icon";
 import prettier from "@iconify-icons/logos/prettier";
@@ -22,6 +26,9 @@ import tailwind from "@iconify-icons/logos/tailwindcss-icon";
 import testingLibrary from "@iconify-icons/logos/testing-library";
 import typescript from "@iconify-icons/logos/typescript-icon";
 import vitest from "@iconify-icons/logos/vitest";
+import api from "@iconify-icons/tabler/api";
+import devices from "@iconify-icons/tabler/devices";
+import seo from "@iconify-icons/tabler/seo";
 import { getTranslations } from "next-intl/server";
 import { Section } from "@/components/Section/Section";
 import { SymbolIcon } from "@/components/SymbolIcon/SymbolIcon";
@@ -34,20 +41,27 @@ const skills = [
   { name: "HTML", icon: withLightText(html) },
   { name: "CSS / SCSS", icon: withLightText(css) },
   { name: "Sass", icon: sass },
+  { name: "Responsive Design", icon: devices },
   { name: "Tailwind", icon: tailwind },
+  { name: "Chakra UI", icon: chakra },
   { name: "React.js", icon: react },
   { name: "Next.js", icon: nextjs },
   { name: "Angular", icon: angular },
   { name: "Redux Toolkit", icon: redux },
+  { name: "Zustand", icon: zustand, invert: true },
   { name: "Jotai", icon: jotai, invert: true },
   { name: "TanStack Query", icon: reactQuery },
+  { name: "REST APIs", icon: api },
   { name: "Framer Motion", icon: framer, invert: true },
   { name: "Figma", icon: figma },
+  { name: "SEO", icon: seo },
   { name: "Sanity (CMS)", icon: sanity },
   { name: "Git", icon: git },
   { name: "GitHub", icon: github, invert: true },
   { name: "Bitbucket", icon: bitbucket },
+  { name: "Jira", icon: jira },
   { name: "Prettier", icon: prettier },
+  { name: "Biome", icon: biome },
   {
     name: "Cypress (e2e)",
     icon: {

@@ -18,7 +18,7 @@ interface ProjectItem {
 }
 
 export interface ProjectData {
-  id: "salesAssistant" | "houseStaff";
+  id: "salesAssistant" | "houseStaff" | "tikTalk";
   video: string;
   poster: string;
   screens?: ProjectScreen[];

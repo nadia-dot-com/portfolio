@@ -64,6 +64,22 @@
         "products": "Products",
         "wishlist": "Wishlist"
       }
+    },
+    "tikTalk": {
+      "title": "Tik-Talk",
+      "text": "Frontend of a small messenger and social network with profiles, search and settings, built with Angular.",
+      "items": {
+        "auth": "Login with route guards for protected pages",
+        "tokens": "HTTP interceptor that refreshes the expired token and retries requests",
+        "search": "User search with debounced filters",
+        "settings": "Profile settings form with validation and avatar drag and drop"
+      },
+      "screens": {
+        "login": "Login",
+        "profile": "Profile",
+        "search": "Search",
+        "settings": "Settings"
+      }
     }
   },
   "contact": {

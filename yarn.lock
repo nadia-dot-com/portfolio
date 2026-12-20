@@ -719,6 +719,13 @@
   dependencies:
     "@formatjs/fast-memoize" "3.1.7"
 
+"@iconify-icons/devicon@^2.0.33":
+  version "2.0.33"
+  resolved "https://registry.npmjs.org/@iconify-icons/devicon/-/devicon-2.0.33.tgz#7dc559d9cc45dca1c53e0c97d1749cafc880c42f"
+  integrity sha512-W9u6THYqqB9lbLDZ5tNSVJaImWRjAmDwl1CeawX7hwbPB2qT7R60E6/a42GeBrUUgonmjhuF5Ea1TN2aspyKGQ==
+  dependencies:
+    "@iconify/types" "*"
+
 "@iconify-icons/logos@^2.0.6":
   version "2.0.6"
   resolved "https://registry.yarnpkg.com/@iconify-icons/logos/-/logos-2.0.6.tgz#af98415ee9fad3fbee47442f3034f77d514f1a7a"
