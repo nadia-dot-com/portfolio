@@ -11,6 +11,8 @@
   "hero": {
     "role": "Frontend Developer",
     "intro": "Я Надія, frontend-розробниця з комерційним досвідом створення сучасних вебзастосунків із використанням React, Next.js, Angular та TypeScript. Мені подобається чистий код, мінімум залежностей та інтуїтивнi інтерфейси.",
+    "recommendations": "Дивіться, що колеги кажуть про роботу зі мною",
+    "recommendationsUrl": "https://www.linkedin.com/in/nadiia-lezhanska/details/recommendations/",
     "cta": "Написати мені",
     "cv": "Завантажити CV",
     "photoAlt": "Портрет Надії Лежанської"

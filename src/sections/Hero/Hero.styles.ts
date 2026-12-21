@@ -3,7 +3,7 @@ import { button, gradientText, sectionBase } from "@/components/shared.styles";
 
 export const styles = {
   root: {
-    height: "92dvh",
+    minHeight: "92dvh",
     ...sectionBase,
     justifyContent: "space-between",
     clipPath: "inset(0 -100vh 0 -100vw)",
@@ -63,6 +63,38 @@ export const styles = {
     fontSize: { base: "md", md: "xl" },
     lineHeight: "1.5",
     fontWeight: 600,
+  },
+  recommendations: {
+    display: "inline-flex",
+    alignItems: "center",
+    gap: 2,
+    fontSize: { base: "md", md: "xl" },
+    lineHeight: "1.5",
+    fontWeight: 600,
+    bgGradient: "to-r",
+    gradientFrom: "accent-pink-color",
+    gradientTo: "accent-blue-color",
+    bgClip: "text",
+    color: "transparent",
+    transition: "opacity 0.2s",
+    position: "relative",
+    textDecoration: "none",
+    _hover: { opacity: 0.8, textDecoration: "none" },
+    _after: {
+      content: '""',
+      position: "absolute",
+      left: 0,
+      right: 0,
+      bottom: "-2px",
+      height: "1px",
+      bgGradient: "to-r",
+      gradientFrom: "accent-pink-color",
+      gradientTo: "accent-blue-color",
+    },
+  },
+  recommendationsIcon: {
+    boxSize: "1em",
+    color: "accent-blue-color",
   },
   actions: {
     flexWrap: "wrap",

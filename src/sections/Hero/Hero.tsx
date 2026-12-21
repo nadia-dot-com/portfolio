@@ -1,4 +1,13 @@
-import { Button, Flex, Heading, Image, Text } from "@chakra-ui/react";
+import {
+  Button,
+  Flex,
+  Heading,
+  Icon,
+  Image,
+  Link,
+  Text,
+} from "@chakra-ui/react";
+import { ArrowUpRight } from "lucide-react";
 import NextImage from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { NextLink } from "@/components/NextLink/NextLink";
@@ -16,6 +25,17 @@ export async function Hero() {
           {t("hero.role")}
         </Heading>
         <Text {...styles.text}>{t("hero.intro")}</Text>
+        <Link
+          href={t("hero.recommendationsUrl")}
+          target="_blank"
+          rel="noopener noreferrer"
+          {...styles.recommendations}
+        >
+          {t("hero.recommendations")}
+          <Icon {...styles.recommendationsIcon}>
+            <ArrowUpRight />
+          </Icon>
+        </Link>
         <Flex {...styles.actions}>
           <Button {...styles.button}>
             <NextLink href="#contact">{t("hero.cta")}</NextLink>

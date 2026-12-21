@@ -11,6 +11,8 @@
   "hero": {
     "role": "Frontend Developer",
     "intro": "I’m Nadiia, a frontend developer with commercial experience in building modern web applications using React, Next.js, Angular and TypeScript. I like clean code, fewer dependencies and interfaces that feel obvious to use.",
+    "recommendations": "See what colleagues say about working with me",
+    "recommendationsUrl": "https://www.linkedin.com/in/nadiia-lezhanska/details/recommendations/",
     "cta": "Contact me",
     "cv": "Download CV",
     "photoAlt": "Portrait of Nadiia Lezhanska"
