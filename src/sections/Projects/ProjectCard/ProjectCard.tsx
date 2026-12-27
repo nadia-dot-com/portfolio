@@ -81,7 +81,11 @@ export async function ProjectCard({
           <Flex {...styles.actions}>
             {liveUrl && (
               <Button asChild {...styles.button}>
-                <NextLink href={liveUrl}>
+                <NextLink
+                  href={liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {t("projects.live")}
                   <Icon>
                     <ArrowUpRight />
@@ -91,7 +95,11 @@ export async function ProjectCard({
             )}
             {githubUrl && (
               <Button asChild {...styles.secondaryButton}>
-                <NextLink href={githubUrl}>
+                <NextLink
+                  href={githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   GitHub
                   <Icon>
                     <SymbolIcon icon={githubOutline} />
@@ -103,7 +111,11 @@ export async function ProjectCard({
         )}
         {storybookUrl && (
           <Button asChild {...styles.button}>
-            <NextLink href={storybookUrl}>
+            <NextLink
+              href={storybookUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Storybook
               <Icon>
                 <ArrowUpRight />
