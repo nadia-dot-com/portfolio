@@ -10,7 +10,7 @@
   },
   "hero": {
     "role": "Frontend Developer",
-    "intro": "Mam na imię Nadiia jestem frontend developerką z komercyjnym doświadczeniem w tworzeniu nowoczesnych aplikacji webowych z wykorzystaniem React, Next.js, Angular i TypeScript. Dbam o czysty, łatwy w utrzymaniu kod, przemyślany UX i niezawodność aplikacji przy minimalnej liczbie zależności.",
+    "intro": "Mam na imię Nadiia, jestem frontend developerką z komercyjnym doświadczeniem w tworzeniu nowoczesnych aplikacji webowych z wykorzystaniem React, Next.js, Angular i TypeScript. Dbam o czysty, łatwy w utrzymaniu kod, przemyślany UX i niezawodność aplikacji przy minimalnej liczbie zależności.",
     "recommendations": "Zobacz, co koledzy mówią o pracy ze mną",
     "recommendationsUrl": "https://www.linkedin.com/in/nadiia-lezhanska/details/recommendations/",
     "cta": "Napisz do mnie",
@@ -33,9 +33,9 @@
     },
     "salesAssistant": {
       "title": "Sales Assistant",
-      "text": "Asystent AI, który pomaga sprzedawcy znaleźć odpowiedni produkt głosowo lub tekstowo.",
+      "text": "Asystent AI, który pomaga pracownikom sklepu znajdować odpowiednie produkty podczas rozmowy z klientem – za pomocą głosu lub tekstu.",
       "items": {
-        "voice": "Rozpoznawanie mowy",
+        "voice": "Rozpoznawanie mowy (browser Web Speech API)",
         "chat": "Czat AI z historią sesji, tagami dopasowania i obsługą błędów",
         "pdp": "Strona produktu (PDP)",
         "cart": "Koszyk dla gościa i użytkownika (integracja z commercetools)"
@@ -51,7 +51,7 @@
     },
     "houseStaff": {
       "title": "House Staff",
-      "text": "Sklep z meblami z pełnym procesem zakupowym, od przeglądania produktów po złożenie zamówienia.",
+      "text": "Aplikacja e-commerce z meblami, obejmująca cały proces zakupowy – od przeglądania produktów po składanie zamówień.",
       "items": {
         "wishlist": "Lista życzeń i koszyk dla gości i zalogowanych użytkowników",
         "checkout": "Składanie zamówienia i historia zamówień",
@@ -69,7 +69,7 @@
     },
     "tikTalk": {
       "title": "Tik-Talk",
-      "text": "Frontend małego komunikatora i sieci społecznościowej z profilami, wyszukiwarką i ustawieniami, zbudowany w Angularze.",
+      "text": "Frontend aplikacji społecznościowej stworzonej w Angularze, z profilami użytkowników, wyszukiwarką, ustawieniami i listą subskrybentów.",
       "items": {
         "auth": "Logowanie i guardy chroniące strony dla zalogowanych",
         "tokens": "Interceptor HTTP, który odświeża wygasły token i ponawia żądania",
@@ -85,7 +85,7 @@
     }
   },
   "contact": {
-    "title": "Jestem otwarta na nowe propozycje pracy i ciekawe projekty.",
+    "title": "Jestem otwarta na nowe oferty pracy i ciekawe projekty.",
     "contactDataTitle": "Kontakt",
     "contactData": {
       "phone": "+48 577 736 858",

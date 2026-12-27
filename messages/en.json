@@ -35,7 +35,7 @@
       "title": "Sales Assistant",
       "text": "AI assistant that helps a salesperson find the right product by voice or text.",
       "items": {
-        "voice": "Voice recognition",
+        "voice": "Voice recognition (browser Web Speech API)",
         "chat": "AI chat with session history, match tags and error handling",
         "pdp": "Product page (PDP)",
         "cart": "Guest and user cart (integrated with commercetools)"
@@ -69,7 +69,7 @@
     },
     "tikTalk": {
       "title": "Tik-Talk",
-      "text": "Frontend of a small messenger and social network with profiles, search and settings, built with Angular.",
+      "text": "Angular frontend for a social networking app with user profiles, search, settings and a subscriber list.",
       "items": {
         "auth": "Login with route guards for protected pages",
         "tokens": "HTTP interceptor that refreshes the expired token and retries requests",
