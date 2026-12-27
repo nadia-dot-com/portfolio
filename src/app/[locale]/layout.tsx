@@ -58,12 +58,29 @@ export default async function RootLayout({
 }: LayoutProps<"/[locale]">) {
   const locale = await getLocale();
 
+  const personJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Nadiia Lezhanska",
+    jobTitle: "Frontend Developer",
+    url: "https://nadiia-lezhanska.vercel.app",
+    sameAs: [
+      "https://github.com/nadia-dot-com",
+      "https://linkedin.com/in/nadiia-lezhanska",
+    ],
+  };
+
   return (
     <html
       lang={locale}
       className={`${nunitoSans.variable} ${manrope.variable}`}
     >
       <body>
+        <script
+          type="application/ld+json"
+          // biome-ignore lint/security/noDangerouslySetInnerHtml: static JSON-LD
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <NextIntlClientProvider>
           <Provider>
             <Header />
