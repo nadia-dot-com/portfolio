@@ -19,7 +19,7 @@
   },
   "tools": {
     "title": "Skills & tools",
-    "text": "The skills and tools, I use:"
+    "text": "Technologies and tools I work with:"
   },
   "projects": {
     "title": "Projects",
@@ -33,12 +33,12 @@
     },
     "salesAssistant": {
       "title": "Sales Assistant",
-      "text": "AI assistant that helps a salesperson find the right product by voice or text.",
+      "text": "AI assistant that helps a salespersons find the right product by voice or text.",
       "items": {
-        "voice": "Voice recognition (browser Web Speech API)",
-        "chat": "AI chat with session history, match tags and error handling",
+        "voice": "Speech-to-text (browser Web Speech API)",
+        "chat": "AI chat with session history, matching tags and error handling",
         "pdp": "Product page (PDP)",
-        "cart": "Guest and user cart (integrated with commercetools)"
+        "cart": "Shopping carts for guests and logged-in users (integrated with commercetools)"
       },
       "screens": {
         "voice": "Voice",
@@ -55,7 +55,7 @@
       "items": {
         "wishlist": "Wishlist and cart for guests and logged-in users",
         "checkout": "Checkout and order history",
-        "auth": "Google sign-in and user account",
+        "auth": "Google sign-in and user dashboard",
         "state": "State management with useReducer and Context"
       },
       "screens": {
@@ -71,10 +71,10 @@
       "title": "Tik-Talk",
       "text": "Angular frontend for a social networking app with user profiles, search, settings and a subscriber list.",
       "items": {
-        "auth": "Login with route guards for protected pages",
+        "auth": "Login and route guards for protected pages",
         "tokens": "HTTP interceptor that refreshes the expired token and retries requests",
         "search": "User search with debounced filters",
-        "settings": "Profile settings form with validation and avatar drag and drop"
+        "settings": "Profile settings form with validation and drag-and-drop avatar upload"
       },
       "screens": {
         "login": "Login",

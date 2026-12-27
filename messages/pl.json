@@ -11,11 +11,11 @@
   "hero": {
     "role": "Frontend Developer",
     "intro": "Mam na imię Nadiia, jestem frontend developerką z komercyjnym doświadczeniem w tworzeniu nowoczesnych aplikacji webowych z wykorzystaniem React, Next.js, Angular i TypeScript. Dbam o czysty, łatwy w utrzymaniu kod, przemyślany UX i niezawodność aplikacji przy minimalnej liczbie zależności.",
-    "recommendations": "Zobacz, co koledzy mówią o pracy ze mną",
+    "recommendations": "Zobacz, co współpracownicy mówią o pracy ze mną",
     "recommendationsUrl": "https://www.linkedin.com/in/nadiia-lezhanska/details/recommendations/",
     "cta": "Napisz do mnie",
     "cv": "Pobierz CV",
-    "photoAlt": "Portret Nadiii Lezhanskiej"
+    "photoAlt": "Portret Nadii Lezhanskiej"
   },
   "tools": {
     "title": "Umiejętności i narzędzia",
@@ -23,7 +23,7 @@
   },
   "projects": {
     "title": "Projekty",
-    "live": "Przejdź do dema",
+    "live": "Zobacz demo",
     "video": "Wideo z działania",
     "gallery": {
       "expand": "Powiększ",
@@ -38,24 +38,24 @@
         "voice": "Rozpoznawanie mowy (browser Web Speech API)",
         "chat": "Czat AI z historią sesji, tagami dopasowania i obsługą błędów",
         "pdp": "Strona produktu (PDP)",
-        "cart": "Koszyk dla gościa i użytkownika (integracja z commercetools)"
+        "cart": "Koszyk dla gości i zalogowanych użytkowników (integracja z commercetools)."
       },
       "screens": {
         "voice": "Głos",
         "chat": "Wyniki czatu",
         "product": "Strona produktu",
-        "popover": "Mini koszyk",
+        "popover": "Minikoszyk",
         "cart": "Koszyk",
-        "checkout": "Checkout"
+        "checkout": "Finalizacja zamówienia"
       }
     },
     "houseStaff": {
       "title": "House Staff",
       "text": "Aplikacja e-commerce z meblami, obejmująca cały proces zakupowy – od przeglądania produktów po składanie zamówień.",
       "items": {
-        "wishlist": "Lista życzeń i koszyk dla gości i zalogowanych użytkowników",
+        "wishlist": "Lista życzeń, koszyk dla gości i zalogowanych użytkowników",
         "checkout": "Składanie zamówienia i historia zamówień",
-        "auth": "Logowanie przez Google i konto użytkownika",
+        "auth": "Logowanie przez Google i panel użytkownika",
         "state": "Zarządzanie stanem przez useReducer i Context"
       },
       "screens": {
@@ -71,10 +71,10 @@
       "title": "Tik-Talk",
       "text": "Frontend aplikacji społecznościowej stworzonej w Angularze, z profilami użytkowników, wyszukiwarką, ustawieniami i listą subskrybentów.",
       "items": {
-        "auth": "Logowanie i guardy chroniące strony dla zalogowanych",
+        "auth": "Logowanie i guardy chroniące dostęp do stron wymagających logowania",
         "tokens": "Interceptor HTTP, który odświeża wygasły token i ponawia żądania",
-        "search": "Wyszukiwarka użytkowników z filtrami z debounce",
-        "settings": "Formularz ustawień profilu z walidacją i dodawaniem avatara przez drag and drop"
+        "search": "Wyszukiwanie użytkowników z opóźnionym filtrowaniem (debounce)",
+        "settings": "Formularz ustawień profilu z walidacją i dodawaniem avatara przez drag-and-drop"
       },
       "screens": {
         "login": "Logowanie",
@@ -92,7 +92,7 @@
       "email": "nadiialezhanska@gmail.com",
       "location": "Wrocław, Polska"
     },
-    "socialMediaTitle": "Social media",
+    "socialMediaTitle": "Media społecznościowe",
     "socialMedia": {
       "github": "https://github.com/nadia-dot-com",
       "linkedin": "https://www.linkedin.com/in/nadiia-lezhanska"
